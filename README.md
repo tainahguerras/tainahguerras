@@ -23,8 +23,8 @@ Bem-vinde ao meu perfil do github! :octocat:
 - AWS (Airflow)
 - Jupyter Notebook
 - PowerBI
-- Google Sheets e Slides
 - Git/GitHub
+- Google Sheets e Slides
 
 ### Vamos nos conectar?
 <a href="https://www.linkedin.com/in/tainahguerra" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40"></a>
