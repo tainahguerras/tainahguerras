@@ -3,13 +3,12 @@
 Bem-vinde ao meu perfil do github! :octocat:
 
 ### Sobre mim:
-👩🏻‍💻 Graduanda em Ciência de Dados na UFMS
 
-🎓 Graduada em Ciências Biológicas na UFPE 
+🎓 Graduada em Ciência de Dados na UFMS e em Ciências Biológicas na UFPE 
 
 🎯 Meu objetivo é aplicar minha experiência em dados para enfrentar desafios do mundo real e criar soluções impactantes
 
-😊 Extras: Eu desenho (mal), ando de skate (razoável) e consigo resolver um cubo mágico em 1 minuto
+😊 Extras: Sou colecionadora de hobbies, mas meus favoritos são mergulho, artes manuais, skate e patins.
 
 ### Projetos:
 - [Análise de dados do Programa de Monitoramento de Praias (Python e Power BI)](https://github.com/tainahguerras/PMP-Petrobras-Analise)
