@@ -17,6 +17,7 @@ Bem-vinde ao meu perfil do github! :octocat:
 - [Análise Exploratória de Dados e Estatística (Python)](https://github.com/tainahguerras/Estatistica-ADA-Santander)
 
 ### Linguagens e Ferramentas:
+<img src="https://banner2.cleanpng.com/20180525/bh/avqlvhfq2.webp" width="4%"/>  
 <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" width="4%"/>  
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Pandas_mark.svg/1200px-Pandas_mark.svg.png" width="4.2%"/>  
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Matplotlib_icon.svg/1200px-Matplotlib_icon.svg.png" width="4%"/>  
