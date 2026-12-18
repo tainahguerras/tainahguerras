@@ -21,6 +21,9 @@ Bem-vinde ao meu perfil do github! :octocat:
 - Databricks
 - Apache Spark
 - AWS (Airflow)
+- Jupyter Notebook
+- PowerBI
+- Google Sheets e Slides
 - Git/GitHub
 
 ### Vamos nos conectar?
