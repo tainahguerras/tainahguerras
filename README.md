@@ -4,7 +4,7 @@ Bem-vinde ao meu perfil do github! :octocat:
 
 ### Sobre mim:
 
-🎓 Graduada em Ciência de Dados na UFMS e em Ciências Biológicas na UFPE 
+🎓 Graduada em Ciência de Dados pela UFMS e em Ciências Biológicas pela UFPE 
 
 🎯 Meu objetivo é aplicar e desenvolver minha experiência em dados na construção e manutenção de estruturas de dados robustas que suportem o crescimento do negócio com propósito e assetividade.
 
