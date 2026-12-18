@@ -18,6 +18,7 @@ Bem-vinde ao meu perfil do github! :octocat:
 
 ### Linguagens e Ferramentas:
 - Python e SQL
+- Databricks
 - Apache Spark
 - AWS (Airflow)
 - Git/GitHub
